@@ -8,7 +8,7 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-64bit
 // TODO:
 
 ###How to compile DigitalKnob for Linux
-// TODO:
+https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Linux
 
 ###How to compile DigitalKnob for Android
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Android
