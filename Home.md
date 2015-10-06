@@ -11,7 +11,7 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-64bit
 // TODO:
 
 ###How to compile DigitalKnob for Android
-// TODO:
+https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Android
 
 ###How to compile DigitalKnob for iOS
 // TODO:
