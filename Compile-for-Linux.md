@@ -13,7 +13,7 @@ Compile DigitalKnob for Linux
 "the repository will be downloaded to this folder"
 when done..
 
-"in DKCreator..."
+"in DKCreator..." <br>
 4. Select the OS (LINUX) - "second box"
 5. Click libraries icon, (Build All Libraries)
 
