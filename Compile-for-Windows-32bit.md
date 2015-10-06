@@ -15,8 +15,8 @@ Compile DigitalKnob for Windows 32bit
 when done.. <br>
 
 "in DKCreator..." <br>
-4. Select the OS (WIN32) - "second box"
-5. Click libraries icon, (Build All Libraries)
+4. Select the OS (WIN32) - "second box" <br>
+5. Click libraries icon, (Build All Libraries) <br>
 
 "This will download and compile all libraries..   any errors should be reported, aquawicket@hotmail.com"
 
