@@ -23,7 +23,7 @@ when done.. <br>
      "debugging and fixing of this program takes place here"
 
 "If all libraries compile" <br>
-6. Select App (DKCreator) - "first box"
+6. Select App (DKCreator) - "first box" <br>
 7. Press (Play) - (Build App)
 
      "debugging and fixing of this program takes place here as well"
