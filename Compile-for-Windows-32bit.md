@@ -12,9 +12,9 @@ Compile DigitalKnob for Windows 32bit
 
 "this will create a directory on your C:/ drive...   c:/digitalknob"
 "the repository will be downloaded to this folder"
-when done..
+when done.. <br>
 
-"in DKCreator..."
+"in DKCreator..." <br>
 4. Select the OS (WIN32) - "second box"
 5. Click libraries icon, (Build All Libraries)
 
