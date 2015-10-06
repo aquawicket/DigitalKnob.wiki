@@ -4,6 +4,18 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 ###How to compile DigitalKnob for Windows 64
 // TODO:
 
+###How to compile DigitalKnob for Mac OSX
+// TODO:
+
+###How to compile DigitalKnob for Linux
+// TODO:
+
+###How to compile DigitalKnob for Android
+// TODO:
+
+###How to compile DigitalKnob for iOS
+// TODO:
+
 
 
 
