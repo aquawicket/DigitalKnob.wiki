@@ -1,3 +1,7 @@
-DKCreator Screenshot 01/19/15 
+**How to compile DigitalKnob for Windows 32**<br>
+https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
-(http://digitalknob.com/Images/Screenshot_1.png)
+// TODO:
+// finish this documentation
+
+// aquawicket@hotmail.com
