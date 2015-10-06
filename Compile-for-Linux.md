@@ -3,7 +3,7 @@ Compile DigitalKnob for Linux
 
 1. Download DKCreator <br>
      http://DigitalKnob.com/Download/DKCreator-linux.zip <br>
-     "This will extract to (1) DKCreator executable and (1) DKCreator-Data folder"
+     "This will extract to (1) DKCreator executable and (1) DKCreator-Data folder" <br>
      "run DKCreator"
 
 ###"DKCreator opened successfully :D"<br>
