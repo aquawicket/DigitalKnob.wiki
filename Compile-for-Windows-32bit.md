@@ -1,7 +1,7 @@
 Compile DigitalKnob for Windows 32bit
 -------------------------------------
 
-1. Download DKCreator.exe for windows 32
+1. Download DKCreator.exe
      http://DigitalKnob.com/Download/DKCreator.exe <br>
      "This is a portable exe and all package assets will be deployed into a /DKCreator folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
