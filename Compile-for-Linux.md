@@ -21,7 +21,7 @@ when done..
 
      "debugging and fixing of this program takes place here"
 
-"If all libraries compile"
+"If all libraries compile" <br>
 6. Select App (DKCreator) - "first box"
 7. Press (Play) - (Build App)
 
