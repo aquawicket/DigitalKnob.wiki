@@ -19,6 +19,6 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-iOS
 <br>
 <br>
 
-// TODO:
-// finish this documentation
-// aquawicket@hotmail.com
+// TODO: <br>
+// finish this documentation <br>
+// aquawicket@hotmail.com <br>
