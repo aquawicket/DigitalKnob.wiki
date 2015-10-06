@@ -1,1 +1,33 @@
-//TODO:
+Compile DigitalKnob for Linux
+-------------------------------------
+
+1. Download DKCreator for Linux
+     http://DigitalKnob.com/Download/DKCreator-linux.zip
+     "This will extract to (1) DKCreator executable and (1) DKCreator-Data folder"
+
+###"DKCreator opened successfully :D"<br>
+2. click the refresh button (just below the D of the DKCreator logo) 
+3. click (Svn Update) - "allow DKCreator to attempt to install tools and do the svn update"
+
+"this will create a directory on your Desktop/digitalknob"
+"the repository will be downloaded to this folder"
+when done..
+
+"in DKCreator..."
+4. Select the OS (LINUX) - "second box"
+5. Click libraries icon, (Build All Libraries)
+
+"This will download and compile all libraries..   any errors should be reported, aquawicket@hotmail.com"
+
+     "debugging and fixing of this program takes place here"
+
+"If all libraries compile"
+6. Select App (DKCreator) - "first box"
+7. Press (Play) - (Build App)
+
+     "debugging and fixing of this program takes place here as well"
+
+If we got past all those steps, you should have been able to build all of the libraries and DKCreator 
+yourself. Now, we try to build all of the tests. 
+
+      *TODO: "finish this tutorial
