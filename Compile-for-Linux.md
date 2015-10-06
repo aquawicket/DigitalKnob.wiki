@@ -11,7 +11,7 @@ Compile DigitalKnob for Linux
 3. click (Svn Update) ![](http://www.digitalknob.com/Images/svnupdate.png) <br>
 "allow DKCreator to attempt to install tools and do the svn update"
 
-"this will create a directory on your Desktop/digitalknob"
+"this will create a directory on your Desktop/digitalknob" <br>
 "the repository will be downloaded to this folder"
 when done..
 
