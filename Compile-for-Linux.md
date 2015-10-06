@@ -4,8 +4,9 @@ Compile DigitalKnob for Linux
 1. Download DKCreator <br>
      http://DigitalKnob.com/Download/DKCreator-linux.zip <br>
      "This will extract to (1) DKCreator executable and (1) DKCreator-Data folder"
+     "run DKCreator"
 
-###"DKCreator.exe opened successfully :D"<br>
+###"DKCreator opened successfully :D"<br>
 2. click (Refresh) ![](http://www.digitalknob.com/Images/svn.png) <br>
 3. click (Svn Update) ![](http://www.digitalknob.com/Images/svnupdate.png) <br>
 "allow DKCreator to attempt to install tools and do the svn update"
