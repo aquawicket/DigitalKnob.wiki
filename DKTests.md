@@ -1,52 +1,52 @@
 ### DKTest1
-(Core libraries) - bare minimum
-Boost
-DKCore
+(Core libraries) - bare minimum <br>
+Boost <br>
+DKCore <br>
 
 ### DKTest2
-(Duktape libraries) - javascript bridge (no window/gui)
-Boost
-duktape
-archive
-bzip2
-xz
-OpenThreads
-osg
-osgDB
-DKCore
-DKArchive
-DKAssets
-DKFile
-DKDuktape
+(Duktape libraries) - javascript bridge (no window/gui) <br>
+Boost <br>
+duktape <br>
+archive <br>
+bzip2 <br>
+xz <br>
+OpenThreads <br>
+osg <br>
+osgDB <br>
+DKCore <br>
+DKArchive <br>
+DKAssets <br>
+DKFile <br>
+DKDuktape <br>
 
 
 ### DKTest3
-(Gui libraries) - window / browser
-Boost
-archive
-bzip2
-xz
-zlib
-freetype
-threadpool
-OpenThreads
-osg
-osgDB
-osgGA
-osgViewer
-DKCore
-DKArchive
-DKAssets
-DKFile
-DKViewer
-DKWindow
-DKGui
-DKWidget
-DKXml
-DKThread
+(Gui libraries) - window / browser <br>
+Boost <br>
+archive <br>
+bzip2 <br>
+xz <br>
+zlib <br>
+freetype <br>
+threadpool <br>
+OpenThreads <br>
+osg <br>
+osgDB <br>
+osgGA <br>
+osgViewer <br>
+DKCore <br>
+DKArchive <br>
+DKAssets <br>
+DKFile <br>
+DKViewer <br>
+DKWindow <br>
+DKGui <br>
+DKWidget <br>
+DKXml <br>
+DKThread <br>
 
 ### DKTest4
-(All libraries) 
+(All libraries)
 
 ### DKTest5
 (Cef Browser)
