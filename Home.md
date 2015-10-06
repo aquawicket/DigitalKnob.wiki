@@ -14,15 +14,10 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Linux
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Android
 
 ###How to compile DigitalKnob for iOS
-// TODO:
+https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-iOS
 
-
-
-
-
-
-
-
+<br>
+<br>
 
 // TODO:
 // finish this documentation
