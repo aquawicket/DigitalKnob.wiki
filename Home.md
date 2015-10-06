@@ -2,7 +2,8 @@
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
 ###How to compile DigitalKnob for Windows 64
-// TODO:
+The process is the same as win32 for 64bit, however, choose "Win64" in each step. ;)
+https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
 ###How to compile DigitalKnob for Mac OSX
 // TODO:
