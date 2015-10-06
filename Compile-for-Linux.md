@@ -14,7 +14,7 @@ Compile DigitalKnob for Linux
 when done..
 
 "in DKCreator..." <br>
-4. Select the OS (LINUX) - "second box"
+4. Select the OS (LINUX) - "second box" <br>
 5. Click libraries icon, (Build All Libraries)
 
 "This will download and compile all libraries..   any errors should be reported, aquawicket@hotmail.com"
