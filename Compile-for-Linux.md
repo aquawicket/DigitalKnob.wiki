@@ -12,7 +12,7 @@ Compile DigitalKnob for Linux
 "allow DKCreator to attempt to install tools and do the svn update"
 
 "this will create a directory on your Desktop/digitalknob" <br>
-"the repository will be downloaded to this folder"
+"the repository will be downloaded to this folder" <br>
 when done..
 
 "in DKCreator..." <br>
