@@ -6,7 +6,7 @@ Compile DigitalKnob for Windows 32bit
      "This is a portable exe and all package assets will be deployed into a /DKCreator folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
 ###"DKCreator.exe opened successfully :D"<br>
-2. click the (Refresh) ![](http://www.digitalknob.com/Images/svn.png) <br>
+2. click (Refresh) ![](http://www.digitalknob.com/Images/svn.png) <br>
 3. click (Svn Update) ![](http://www.digitalknob.com/Images/svnupdate.png) <br>
 "allow DKCreator to attempt to install tools and do the svn update"
 
