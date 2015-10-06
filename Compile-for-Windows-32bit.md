@@ -5,7 +5,7 @@ Compile DigitalKnob for Windows 32bit
      http://DigitalKnob.com/Download/DKCreator.exe
      "This is a portable exe and all package assets will be deployed into a /DKCreator folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" 
 
-"So the program opened :D"
+###"So the program opened :D"<br>
 2. click the refresh button (just below the D of the DKCreator logo) 
 3. click (Svn Update) - "allow DKCreator to attempt to install tools and do the svn update"
 
