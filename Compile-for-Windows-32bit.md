@@ -6,7 +6,7 @@ Compile DigitalKnob for Windows 32bit
      "This is a portable exe and all package assets will be deployed into a /DKCreator folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
 ###"DKCreator.exe opened successfully :D"<br>
-2. click the refresh button (just below the D of the DKCreator logo) 
+2. click the refresh button (ftp://aquawicket@ftp.aquawicket.com/DigitalKnob.com/Images/svn.png")
 3. click (Svn Update) - "allow DKCreator to attempt to install tools and do the svn update"
 
 "this will create a directory on your C:/ drive...   c:/digitalknob"
@@ -31,6 +31,5 @@ If we got past all those steps, you should have been able to build all of the li
 yourself. Now, we try to build all of the tests. 
 
       *TODO: "finish this tutorial
-
 
 
