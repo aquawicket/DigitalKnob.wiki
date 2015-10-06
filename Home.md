@@ -1,4 +1,4 @@
-###How to compile DigitalKnob for Windows 32**<br>
+###How to compile DigitalKnob for Windows 32
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
 // TODO:
