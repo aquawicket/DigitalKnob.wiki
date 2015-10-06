@@ -5,9 +5,10 @@ Compile DigitalKnob for Linux
      http://DigitalKnob.com/Download/DKCreator-linux.zip
      "This will extract to (1) DKCreator executable and (1) DKCreator-Data folder"
 
-###"DKCreator opened successfully :D"<br>
-2. click the refresh button (just below the D of the DKCreator logo) 
-3. click (Svn Update) - "allow DKCreator to attempt to install tools and do the svn update"
+###"DKCreator.exe opened successfully :D"<br>
+2. click (Refresh) ![](http://www.digitalknob.com/Images/svn.png) <br>
+3. click (Svn Update) ![](http://www.digitalknob.com/Images/svnupdate.png) <br>
+"allow DKCreator to attempt to install tools and do the svn update"
 
 "this will create a directory on your Desktop/digitalknob"
 "the repository will be downloaded to this folder"
