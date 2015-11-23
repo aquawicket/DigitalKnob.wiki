@@ -6,6 +6,7 @@ Compile DigitalKnob for Android
      "This is a portable exe and all package assets will be deployed into a /DKApp folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" 
 
 ###"DKApp.exe opened successfully :D"<br>
+1. type "dkadmin" on the keyboard ;)
 2. click (Refresh) ![](http://www.digitalknob.com/Images/svn.png) <br>
 3. click (Svn Update) ![](http://www.digitalknob.com/Images/svnupdate.png) <br>
 "allow DKApp to attempt to install tools and do the svn update"
