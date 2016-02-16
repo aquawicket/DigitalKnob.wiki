@@ -75,21 +75,21 @@ xcodebuild -target png17_static -configuration Release build
 
 *JPEG
 * download http://digitalknob.com/Download/Libs/jpegsr6b.zip
-* extract to Libs and rename to jpeg
-* copy /Libs/_patches_/jpeg into jpeg
-* cd into Libs/jpeg and copy paste full command
+* extract to 3rdParty and rename to jpeg
+* copy /3rdParty/_patches_/jpeg into jpeg
+* cd into 3rdParty/jpeg and copy paste full command
 mkdir mac; cd mac; \
-cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/Libs/jpeg; \
+cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/3rdParty/jpeg; \
 xcodebuild -target jpeg-static -configuration Debug build; \
 xcodebuild -target jpeg-static -configuration Release build
 
 *TIFF
 * download http://digitalknob.com/Download/Libs/tiff-4.0.3.zip
-* extract to Libs and rename to tiff
-* copy /Libs/_patches_/zlib into tiff
-* cd into Libs/tiff and copy paste full command
+* extract to 3rdParty and rename to tiff
+* copy /3rdParty/_patches_/zlib into tiff
+* cd into 3rdParty/tiff and copy paste full command
 mkdir mac; cd mac; \
-cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/Libs/tiff; \
+cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/3rdParty/tiff; \
 xcodebuild -target tiff-static -configuration Debug build; \
 xcodebuild -target tiff-static -configuration Release build
 
@@ -98,44 +98,44 @@ xcodebuild -target tiff-static -configuration Release build
 
 *CURL
 * download http://digitalknob.com/Download/Libs/curl-7.34.0.zip
-* extract to Libs and rename to curl
-* copy /Libs/_patches_/curl into curl
-* cd into Libs/curl and copy paste full command
+* extract to 3rdParty and rename to curl
+* copy /3rdParty/_patches_/curl into curl
+* cd into 3rdParty/curl and copy paste full command
 mkdir mac; cd mac; \
 cmake -G "Xcode" \
--DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/Libs/zlib/mac" \
+-DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac" \
 -DBUILD_CURL_EXE=OFF \
 -DBUILD_CURL_TESTS=OFF \
 -DCMAKE_USE_OPENSSL=OFF \
 -DCURL_STATICLIB=ON \
 -DCURL_DISABLE_LDAP=ON \
--DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/zlib \
--DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/zlib/mac/Release/libz.a \
-/Users/"username"/Desktop/digitalknob/Libs/curl; \
+-DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/zlib \
+-DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac/Release/libz.a \
+/Users/"username"/Desktop/digitalknob/3rdParty/curl; \
 xcodebuild -target libcurl -configuration Debug build; \
 xcodebuild -target libcurl -configuration Release build
 
 *BOOST
 * download http://digitalknob.com/Download/Libs/boost_1_57_0.zip
-* extract to Libs and rename to boost
-* copy /Libs/_patches_/boost into boost
-* cd into Libs/boost and copy paste full command
+* extract to 3rdParty and rename to boost
+* copy /3rdParty/_patches_/boost into boost
+* cd into 3rdParty/boost and copy paste full command
 sudo ./bootstrap.sh; \
-sudo ./bjam --toolset=darwin link=static variant=debug runtime-debugging=on runtime-link=static --threading=multi --with-thread --with-chrono --with-date_time --with-regex --with-filesystem --stagedir=/Users/"username"/Desktop/digitalknob/Libs/boost/mac/Debug; \
-sudo ./bjam --toolset=darwin link=static variant=release runtime-debugging=off runtime-link=static --threading=multi --with-thread --with-chrono --with-date_time --with-regex --with-filesystem --stagedir=/Users/"username"/Desktop/digitalknob/Libs/boost/mac/Release
+sudo ./bjam --toolset=darwin link=static variant=debug runtime-debugging=on runtime-link=static --threading=multi --with-thread --with-chrono --with-date_time --with-regex --with-filesystem --stagedir=/Users/"username"/Desktop/digitalknob/3rdParty/boost/mac/Debug; \
+sudo ./bjam --toolset=darwin link=static variant=release runtime-debugging=off runtime-link=static --threading=multi --with-thread --with-chrono --with-date_time --with-regex --with-filesystem --stagedir=/Users/"username"/Desktop/digitalknob/3rdParty/boost/mac/Release
 
 *PUGIXML
 * download http://digitalknob.com/Download/Libs/pugixml-1.6.zip
-* extract to Libs and rename to boost
+* extract to 3rdParty and rename to pugixml
 
 *OSG
 * download http://digitalknob.com/Download/Libs/OpenSceneGraph-3.4.0.zip
-* extract to Libs and rename to OpenSceneGraph
-* copy /Libs/_patches_/OpenSceneGraph into OpenSceneGraph
-* cd into Libs/OpenSceneGraph and copy paste full command
+* extract to 3rdParty and rename to OpenSceneGraph
+* copy /3rdParty/_patches_/OpenSceneGraph into OpenSceneGraph
+* cd into 3rdParty/OpenSceneGraph and copy paste full command
 mkdir mac; cd mac; \
 cmake -G "Xcode" \
--DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/Libs/zlib/mac -I/Users/"username"/Desktop/digitalknob/Libs/png/mac -I/Users/"username"/Desktop/digitalknob/Libs/tiff/mac -I/Users/"username"/Desktop/digitalknob/Libs/jpeg/mac" \
+-DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/png/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/tiff/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/jpeg/mac" \
 -DBUILD_OSG_APPLICATIONS=OFF \
 -DDYNAMIC_OPENTHREADS=OFF \
 -DDYNAMIC_OPENSCENEGRAPH=OFF \
@@ -153,55 +153,55 @@ cmake -G "Xcode" \
 -DOSG_GL_LIBRARY_STATIC=OFF \
 -DOSG_MSVC_VERSIONED_DLL=OFF \
 -DOSG_USE_QT=OFF \
--DCURL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/curl/include \
--DCURL_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/curl/mac/lib/Release/libcurl.a \
--DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/Libs/freetype/include \
--DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/Libs/freetype/include \
--DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/freetype/mac/Release/libfreetype.a \
--DJPEG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/jpeg \
--DJPEG_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/jpeg/mac/Release/libjpeg-static.a \
--DTIFF_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/tiff/libtiff \
--DTIFF_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/tiff/mac/Release/libtiff-static.a \
--DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/zlib \
--DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/zlib/mac/Release/libz.a \
--DPNG_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/png/mac/Release/libpng17.a \
--DPNG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/png/mac/Debug/libpng17d.a \
--DPNG_PNG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/png \
--DGIFLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/gif/lib \
--DGIFLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/gif/mac/Release/lib/.libs/libgif.a \
+-DCURL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/curl/include \
+-DCURL_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/curl/mac/lib/Release/libcurl.a \
+-DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
+-DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
+-DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/mac/Release/libfreetype.a \
+-DJPEG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/jpeg \
+-DJPEG_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/jpeg/mac/Release/libjpeg-static.a \
+-DTIFF_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/tiff/libtiff \
+-DTIFF_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/tiff/mac/Release/libtiff-static.a \
+-DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/zlib \
+-DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac/Release/libz.a \
+-DPNG_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/png/mac/Release/libpng17.a \
+-DPNG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/png/mac/Debug/libpng17d.a \
+-DPNG_PNG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/png \
+-DGIFLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/gif/lib \
+-DGIFLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/gif/mac/Release/lib/.libs/libgif.a \
 -DBoost_INCLUDE_DIR="" \
-/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph; \
+/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *ROCKET
-* download http://digitalknob.com/Download/Libs/libRocket-master.zip
-* extract to Libs and rename to rocket
-* copy /Libs/_patches_/rocket into rocket
-* cd into Libs/rocket and copy paste full command
+* download http://digitalknob.com/Download/3rdParty/libRocket-master.zip
+* extract to 3rdParty and rename to rocket
+* copy /3rdParty/_patches_/rocket into rocket
+* cd into 3rdParty/rocket and copy paste full command
 mkdir mac; cd mac; \
 cmake -G "Xcode" \
 -DBUILD_SHARED_LIBS=OFF \
--DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/Libs/freetype/include \
--DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/Libs/freetype/include \
--DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/freetype/mac/Release/libfreetype.a \
-/Users/"username"/Desktop/digitalknob/Libs/rocket; \
+-DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
+-DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
+-DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/mac/Release/libfreetype.a \
+/Users/"username"/Desktop/digitalknob/3rdParty/rocket; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *BZIP2
 * download http://digitalknob.com/Download/Libs/bzip2-1.0.6.tar.gz
-* extract to Libs and rename to bzip2
-* copy /Libs/_patches_/bzip2 into bzip2
+* extract to 3rdParty and rename to bzip2
+* copy /3rdParty/_patches_/bzip2 into bzip2
 * copy path,  /bzip2 to /bzip2/mac/
-* cd Libs/bzip2/mac
+* cd 3rdParty/bzip2/mac
 * make
 
 *XZ
 * download http://digitalknob.com/Download/Libs/xz-5.2.0.tar.gz
-* extract to Libs and rename to xz
-* copy /Libs/_patches_/xz into xz
-* cd into Libs/OpenSceneGraph and copy paste full command
+* extract to 3rdParty and rename to xz
+* copy /3rdParty/_patches_/xz into xz
+* cd into 3rdParty/OpenSceneGraph and copy paste full command
 mkdir mac; cd mac; mkdir Debug; cd Debug; \
 ../../configure --disable-shared --enable-static; \
 make; \
@@ -211,12 +211,12 @@ make
 
 *ARCHIVE
 * download http://digitalknob.com/Download/Libs/libarchive-master.zip
-* extract to Libs and rename to archive
-* copy /Libs/_patches_/archive into archive
-* cd into Libs/archive and copy paste full command
+* extract to 3rdParty and rename to archive
+* copy /3rdParty/_patches_/archive into archive
+* cd into 3rdParty/archive and copy paste full command
 mkdir mac; cd mac; \
 cmake	 -G "Xcode" \
--DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/Libs/zlib/mac" \
+-DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac" \
 -DBUILD_TESTING=OFF \
 -DENABLE_TEST=OFF \
 -DENABLE_ACL=OFF \
@@ -235,14 +235,14 @@ cmake	 -G "Xcode" \
 -DEXPAT_INCLUDE_DIR="" \
 -DEXPAT_LIBRARY="" \
 -DICONV_INCLUDE_DIR="" \
--DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/zlib \
--DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/zlib/mac/Release/libz.a \
--DLZMA_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/xz/src/liblzma/api \
--DLZMA_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/xz/mac/Release/src/liblzma/.libs/liblzma.a \
--DBZIP2_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/bzip2 \
--DBZIP2_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/bzip2/mac/libbz2.a \
--DBZIP2_LIBRARY_RELEASE=/Users/"username"/Desktop/digitalknob/Libs/bzip2/mac/libbz2.a \
-/Users/"username"/Desktop/digitalknob/Libs/archive; \
+-DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/zlib \
+-DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac/Release/libz.a \
+-DLZMA_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/xz/src/liblzma/api \
+-DLZMA_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/xz/mac/Release/src/liblzma/.libs/liblzma.a \
+-DBZIP2_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/bzip2 \
+-DBZIP2_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/bzip2/mac/libbz2.a \
+-DBZIP2_LIBRARY_RELEASE=/Users/"username"/Desktop/digitalknob/3rdParty/bzip2/mac/libbz2.a \
+/Users/"username"/Desktop/digitalknob/3rdParty/archive; \
 xcodebuild -target archive_static -configuration Debug build; \
 xcodebuild -target archive_static -configuration Release build
 
