@@ -416,19 +416,19 @@ xcodebuild -configuration Release build
 * TODO
 
 *DIGITALKNOB
-* cd into Libs/DigitalKnob and copy paste full command
+* cd into /DKPlugins and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DMAC=ON \
-/Users/"username"/Desktop/digitalknob/DKPlugins/DigitalKnob; \
+/Users/"username"/Desktop/digitalknob/DKPlugins; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
-*DKCREATOR
-* cd into Apps/DKCreator and copy paste full command
+*DKApp
+* cd into Apps/DKApp and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DMAC=ON \
-/Users/"username"/Desktop/digitalknob/Apps/DKCreator; \
+/Users/"username"/Desktop/digitalknob/DKApps/DKApp; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
