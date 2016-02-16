@@ -248,37 +248,37 @@ xcodebuild -target archive_static -configuration Release build
 
 *OPENAL
 * download http://digitalknob.com/Download/Libs/openal-1.15.1.zip
-* extract to Libs and rename to openal
-* copy /Libs/_patches_/openal into openal
-* cd into Libs/openal and copy paste full command
+* extract to 3rdParty and rename to openal
+* copy /3rdParty/_patches_/openal into openal
+* cd into 3rdParty/openal and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DCMAKE_OSX_ARCHITECTURES="x86_64" \
 -DLIBTYPE=STATIC \
 -DEXAMPLES=OFF \
 -DFORCE_STATIC_VCRT=ON \
-/Users/"username"/Desktop/digitalknob/Libs/openal; \
+/Users/"username"/Desktop/digitalknob/3rdParty/openal; \
 xcodebuild -target openal -configuration Debug build; \
 xcodebuild -target openal -configuration Release build
 
 *FREEALUT
 * download http://digitalknob.com/Download/Libs/freealut-1.1.0-src.zip
-* extract to Libs and rename to freealut
-* copy /Libs/_patches_/freealut into freealut
-* cd into Libs/freealut and copy paste full command
+* extract to 3rdParty and rename to freealut
+* copy /3rdParty/_patches_/freealut into freealut
+* cd into 3rdParty/freealut and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
--DOPENAL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/openal/include \
--DOPENAL_LIB_DIR=/Users/"username"/Desktop/digitalknob/Libs/openal/mac \
-/Users/"username"/Desktop/digitalknob/Libs/freealut; \
+-DOPENAL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/openal/include \
+-DOPENAL_LIB_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/openal/mac \
+/Users/"username"/Desktop/digitalknob/3rdParty/freealut; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *OGG
 * download http://digitalknob.com/Download/Libs/libogg-1.3.2.zip
-* extract to Libs and rename to ogg
-* copy /Libs/_patches_/ogg into ogg
-* cd into Libs/ogg and copy paste full command
+* extract to 3rdParty and rename to ogg
+* copy /3rdParty/_patches_/ogg into ogg
+* cd into 3rdParty/ogg and copy paste full command
 mkdir mac; cd mac; mkdir Debug; cd Debug; \
 ../../configure --disable-shared --enable-static --build=x86_64; \
 make; \
@@ -289,30 +289,30 @@ sudo make install
 
 *VORBIS
 * download http://digitalknob.com/Download/Libs/libvorbis-1.3.5.zip
-* extract to Libs and rename to vorbis
-* copy /Libs/_patches_/vorbis into vorbis
-* cd into Libs/archive and copy paste full command
+* extract to 3rdParty and rename to vorbis
+* copy /3rdParty/_patches_/vorbis into vorbis
+* cd into 3rdParty/archive and copy paste full command
 mkdir mac; cd mac; mkdir Debug; cd Debug; \
-../../configure --disable-shared --enable-static --build=x86_64 --with-ogg-libraries=/Users/"username"/Desktop/digitalknob/Libs/ogg/mac/Debug/src/.libs --with-ogg-includes=/Users/"username"/Desktop/digitalknob/Libs/ogg/include; \
+../../configure --disable-shared --enable-static --build=x86_64 --with-ogg-libraries=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/mac/Debug/src/.libs --with-ogg-includes=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/include; \
 make; \
 cd ../; mkdir Release; cd Release; \
-../../configure --disable-shared --enable-static --build=x86_64 --with-ogg-libraries=/Users/"username"/Desktop/digitalknob/Libs/ogg/mac/Release/src/.libs --with-ogg-includes=/Users/"username"/Desktop/digitalknob/Libs/ogg/include; \
+../../configure --disable-shared --enable-static --build=x86_64 --with-ogg-libraries=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/mac/Release/src/.libs --with-ogg-includes=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/include; \
 make
 
 *OSGAUDIO
 * download http://digitalknob.com/Download/Libs/osgaudio-master.zip
-* extract to Libs and rename to osgAudio
-* copy /Libs/_patches_/osgAudio into osgAudio
-* cd into Libs/osgAudio and copy paste full command
+* extract to 3rdParty and rename to osgAudio
+* copy /3rdParty/_patches_/osgAudio into osgAudio
+* cd into 3rdParty/osgAudio and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
--DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/Libs/openal/include -I/Users/"username"/Desktop/digitalknob/Libs/freealut/include" \
+-DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/openal/include -I/Users/"username"/Desktop/digitalknob/3rdParty/freealut/include" \
 -DOSGInstallType="Source And Build Tree" \
--DOSGBuildRoot=/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph/mac \
--DOSGSourceRoot=/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph \
--DALUT_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/freealut/include \
--DALUT_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/freealut/mac/Release/libalut_static.a \
--DALUT_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/freealut/mac/Debug/libalut_static.a \
+-DOSGBuildRoot=/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph/mac \
+-DOSGSourceRoot=/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph \
+-DALUT_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/freealut/include \
+-DALUT_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/freealut/mac/Release/libalut_static.a \
+-DALUT_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/freealut/mac/Debug/libalut_static.a \
 -D0_BUILD_EXAMPLES_OALPP=OFF \
 -D0_BUILD_EXAMPLES_OSGAUDIO=OFF \
 -D0_BUILD_EXAMPLES_OSGAUDIO_LOWLEVEL=OFF \
@@ -321,96 +321,96 @@ cmake  -G "Xcode" \
 -DFMOD_INCLUDE_DIR="" \
 -DFMOD_LIBRARY="" \
 -DOSGAUDIO_INSTALL_DATA=OFF \
--DOPENAL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/openal/include/AL \
--DOPENAL_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/openal/mac/Release/libopenal.a \
--DOGG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/ogg/include \
--DOGG_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/ogg/mac/Release/src/.libs/libogg.a \
--DOGG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/ogg/mac/Debug/src/.libs/libogg.a \
--DVORBIS_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/vorbis/include \
--DVORBIS_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/vorbis/mac/Release/lib/.libs/libvorbis.a \
--DVORBIS_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/vorbis/mac/Debug/lib/.libs/libvorbis.a \
--DVORBISFILE_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/vorbis/include \
--DVORBISFILE_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/vorbis/mac/Release/lib/.libs/libvorbisfile.a \
--DVORBISFILE_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/Libs/vorbis/mac/Debug/lib/.libs/libvorbisfile.a \
-/Users/"username"/Desktop/digitalknob/Libs/osgAudio; \
+-DOPENAL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/openal/include/AL \
+-DOPENAL_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/openal/mac/Release/libopenal.a \
+-DOGG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/include \
+-DOGG_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/mac/Release/src/.libs/libogg.a \
+-DOGG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/ogg/mac/Debug/src/.libs/libogg.a \
+-DVORBIS_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/include \
+-DVORBIS_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/mac/Release/lib/.libs/libvorbis.a \
+-DVORBIS_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/mac/Debug/lib/.libs/libvorbis.a \
+-DVORBISFILE_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/include \
+-DVORBISFILE_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/mac/Release/lib/.libs/libvorbisfile.a \
+-DVORBISFILE_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/vorbis/mac/Debug/lib/.libs/libvorbisfile.a \
+/Users/"username"/Desktop/digitalknob/3rdParty/osgAudio; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *RTMIDI
 * download http://digitalknob.com/Download/Libs/rtmidi-2.1.0.tar.gz
-* extract to Libs and rename to rtmidi
-* copy /Libs/_patches_/rtmidi into rtmidi
-* cd into Libs/rtmidi and copy paste full command
+* extract to 3rdParty and rename to rtmidi
+* copy /3rdParty/_patches_/rtmidi into rtmidi
+* cd into 3rdParty/rtmidi and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
-/Users/"username"/Desktop/digitalknob/Libs/rtmidi; \
+/Users/"username"/Desktop/digitalknob/3rdParty/rtmidi; \
 xcodebuild -target RtMidi -configuration Debug build; \
 xcodebuild -target RtMidi -configuration Release build
 
 *OSGWORKS
 * download http://digitalknob.com/Download/Libs/osgworks-master.zip
-* extract to Libs and rename to osgWorks
-* copy /Libs/_patches_/osgWorks into osgWorks
-* cd into Libs/osgWorks and copy paste full command
+* extract to 3rdParty and rename to osgWorks
+* copy /3rdParty/_patches_/osgWorks into osgWorks
+* cd into 3rdParty/osgWorks and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DOSGInstallType="Source And Build Tree" \
--DOSGBuildRoot="/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph/mac" \
--DOSGSourceRoot="/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph" \
+-DOSGBuildRoot="/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph/mac" \
+-DOSGSourceRoot="/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph" \
 -DBUILD_SHARED_LIBS=OFF \
 -DOSGWORKS_BUILD_APPS=OFF \
 -DOSGWORKS_INSTALL_DATA=OFF \
 -DDIRECTINPUT_ARCH_x64=OFF \
 -DBoost_INCLUDE_DIR="" \
-/Users/"username"/Desktop/digitalknob/Libs/osgWorks; \
+/Users/"username"/Desktop/digitalknob/3rdParty/osgWorks; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *BULLET
 * download http://digitalknob.com/Download/Libs/bullet-2.82-r2704.zip
-* extract to Libs and rename to bullet
-* copy /Libs/_patches_/bullet into bullet
-* cd into Libs/bullet and copy paste full command
+* extract to 3rdParty and rename to bullet
+* copy /3rdParty/_patches_/bullet into bullet
+* cd into 3rdParty/bullet and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DBUILD_DEMOS=OFF \
 -DBUILD_EXTRAS=OFF \
 -DUSE_GLUT=OFF \
-/Users/"username"/Desktop/digitalknob/Libs/bullet; \
+/Users/"username"/Desktop/digitalknob/3rdParty/bullet; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *OSGBULLET
 * download http://digitalknob.com/Download/Libs/osgbullet-master.zip
-* extract to Libs and rename to osgBullet
-* copy /Libs/_patches_/osgBullet into osgBullet
-* cd into Libs/osgBullet and copy paste full command
+* extract to 3rdParty and rename to osgBullet
+* copy /3rdParty/_patches_/osgBullet into osgBullet
+* cd into 3rdParty/osgBullet and copy paste full command
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DOSGInstallType="Source And Build Tree" \
--DOSGBuildRoot="/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph/mac" \
--DOSGSourceRoot="/Users/"username"/Desktop/digitalknob/Libs/OpenSceneGraph" \
+-DOSGBuildRoot="/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph/mac" \
+-DOSGSourceRoot="/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph" \
 -DBulletInstallType="Source And Build Tree" \
--DBulletBuildRoot="/Users/"username"/Desktop/digitalknob/Libs/bullet/mac" \
--DBulletSourceRoot="/Users/"username"/Desktop/digitalknob/Libs/bullet" \
--DosgWorks_DIR="/Users/"username"/Desktop/digitalknob/Libs/osgWorks/mac/lib" \
+-DBulletBuildRoot="/Users/"username"/Desktop/digitalknob/3rdParty/bullet/mac" \
+-DBulletSourceRoot="/Users/"username"/Desktop/digitalknob/3rdParty/bullet" \
+-DosgWorks_DIR="/Users/"username"/Desktop/digitalknob/3rdParty/osgWorks/mac/lib" \
 -DBUILD_SHARED_LIBS=OFF \
 -DOSGBULLET_BUILD_APPLICATIONS=OFF \
 -DOSGBULLET_BUILD_EXAMPLES=OFF \
 -DOSGBULLET_INSTALL_DATA=OFF \
-/Users/"username"/Desktop/digitalknob/Libs/osgBullet; \
+/Users/"username"/Desktop/digitalknob/3rdParty/osgBullet; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
 *THREADPOOL
 * download http://digitalknob.com/Download/Libs/threadpool-0_2_5-src.zip
-* extract to Libs and rename to threadpool
-* copy /Libs/_patches_/threadpool into threadpool
+* extract to 3rdParty and rename to threadpool
+* copy /3rdParty/_patches_/threadpool into threadpool
 
 *DUKTAPE
 * download http://digitalknob.com/Download/Libs/duktape-1.2.2.tar
-* extract to Libs and rename to duktape
-* copy /Libs/_patches_/duktape into duktape
+* extract to 3rdParty and rename to duktape
+* copy /3rdParty/_patches_/duktape into duktape
 
 *CEF
 * TODO
@@ -420,7 +420,7 @@ xcodebuild -configuration Release build
 mkdir mac; cd mac; \
 cmake  -G "Xcode" \
 -DMAC=ON \
-/Users/"username"/Desktop/digitalknob/Libs/DigitalKnob; \
+/Users/"username"/Desktop/digitalknob/DKPlugins/DigitalKnob; \
 xcodebuild -configuration Debug build; \
 xcodebuild -configuration Release build
 
