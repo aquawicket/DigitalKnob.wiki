@@ -27,9 +27,9 @@ OSX 10.10.1 (Yosemity)
 
 *GIF
 * download http://digitalknob.com/Download/Libs/giflib-5.1.1.tar.gz
-* extract to Libs and rename to gif 
-* copy /Libs/_patches_/gif into gif
-* cd into Libs/gif and copy paste full command
+* extract to 3rdParty and rename to gif 
+* copy /3rdParty/_patches_/gif into gif
+* cd into 3rdParty/gif and copy paste full command
 mkdir mac; cd mac; mkdir Debug; cd Debug; \
 ../../configure --disable-shared --enable-static; \
 make; \
@@ -39,37 +39,37 @@ make
 
 *ZLIB
 * download http://digitalknob.com/Download/Libs/zlib128.zip
-* extract to Libs and rename to zlib
-* copy /Libs/_patches_/zlib into zlib
-* cd into Libs/zlib and copy paste full command
+* extract to 3rdParty and rename to zlib
+* copy /3rdParty/_patches_/zlib into zlib
+* cd into 3rdParty/zlib and copy paste full command
 mkdir mac; cd mac; \
-cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/Libs/zlib; \
+cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/3rdParty/zlib; \
 xcodebuild -target zlibstatic -configuration Debug build; \
 xcodebuild -target zlibstatic -configuration Release build
 
 *FREETYPE
 * download http://digitalknob.com/Download/Libs/freetype-2.5.5.tar.gz
-* extract to Libs and rename to freetype
-* copy /Libs/_patches_/freetype into freetype
-* cd into Libs/freetype and copy paste full command
+* extract to 3rdParty and rename to freetype
+* copy /3rdParty/_patches_/freetype into freetype
+* cd into 3rdParty/freetype and copy paste full command
 mkdir mac; cd mac; \
-cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/Libs/freetype; \
+cmake -G "Xcode" /Users/"username"/Desktop/digitalknob/3rdParty/freetype; \
 xcodebuild -target freetype -configuration Debug build; \
 xcodebuild -target freetype -configuration Release build
 
 *PNG
 * download http://digitalknob.com/Download/Libs/libpng-1.7.0beta34.tar.gz
-* extract to Libs and rename to png
-* copy /Libs/_patches_/png into png
-* cd into Libs/png and copy paste full command
+* extract to 3rdParty and rename to png
+* copy /3rdParty/_patches_/png into png
+* cd into 3rdParty/png and copy paste full command
 mkdir mac; cd mac; \
 cmake -G "Xcode" \
--DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/Libs/zlib/mac" \
+-DCMAKE_C_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac" \
 -DPNG_SHARED=OFF \
 -DPNG_TESTS=OFF \
--DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/Libs/zlib \
--DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/Libs/zlib/mac/Release/libz.a \
-/Users/"username"/Desktop/digitalknob/Libs/png; \
+-DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/zlib \
+-DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac/Release/libz.a \
+/Users/"username"/Desktop/digitalknob/3rdParty/png; \
 xcodebuild -target png17_static -configuration Debug build; \
 xcodebuild -target png17_static -configuration Release build
 
