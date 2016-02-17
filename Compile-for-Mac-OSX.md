@@ -132,46 +132,55 @@ sudo ./bjam --toolset=darwin link=static variant=release runtime-debugging=off r
 * download http://digitalknob.com/Download/Libs/OpenSceneGraph-3.4.0.zip
 * extract to 3rdParty and rename to OpenSceneGraph
 * copy /3rdParty/_patches_/OpenSceneGraph into OpenSceneGraph
-* cd into 3rdParty/OpenSceneGraph and copy paste full command
-mkdir mac; cd mac; \
-cmake -G "Xcode" \
--DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/png/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/tiff/mac -I/Users/"username"/Desktop/digitalknob/3rdParty/jpeg/mac" \
--DBUILD_OSG_APPLICATIONS=OFF \
--DDYNAMIC_OPENTHREADS=OFF \
--DDYNAMIC_OPENSCENEGRAPH=OFF \
--DOSG_GL_DISPLAYLISTS_AVAILABLE=OFF \
--DOSG_GL_MATRICES_AVAILABLE=ON \
--DOSG_GL_VERTEX_FUNCS_AVAILABLE=ON \
--DOSG_GL_VERTEX_ARRAY_FUNCS_AVAILABLE=ON \
--DOSG_GL_FIXED_FUNCTION_AVAILABLE=ON \
--DOSG_CPP_EXCEPTIONS_AVAILABLE=ON \
--DOSG_GL1_AVAILABLE=ON \
--DOSG_GL2_AVAILABLE=ON \
--DOSG_GL3_AVAILABLE=OFF \
--DOSG_GLES1_AVAILABLE=OFF \
--DOSG_GLES2_AVAILABLE=OFF \
--DOSG_GL_LIBRARY_STATIC=OFF \
--DOSG_MSVC_VERSIONED_DLL=OFF \
--DOSG_USE_QT=OFF \
--DCURL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/curl/include \
--DCURL_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/curl/mac/lib/Release/libcurl.a \
--DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
--DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/include \
--DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/freetype/mac/Release/libfreetype.a \
--DJPEG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/jpeg \
--DJPEG_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/jpeg/mac/Release/libjpeg-static.a \
--DTIFF_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/tiff/libtiff \
--DTIFF_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/tiff/mac/Release/libtiff-static.a \
--DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/zlib \
--DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/zlib/mac/Release/libz.a \
--DPNG_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/png/mac/Release/libpng17.a \
--DPNG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/3rdParty/png/mac/Debug/libpng17d.a \
--DPNG_PNG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/png \
--DGIFLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/3rdParty/gif/lib \
--DGIFLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/3rdParty/gif/mac/Release/lib/.libs/libgif.a \
--DBoost_INCLUDE_DIR="" \
-/Users/"username"/Desktop/digitalknob/3rdParty/OpenSceneGraph; \
-xcodebuild -configuration Debug build; \
+* cd into 3rdParty/OpenSceneGraph and copy paste commands
+
+mkdir mac
+
+cd mac
+
+cmake -G "Xcode"
+-DCMAKE_CXX_FLAGS="-I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/zlib/mac 
+-I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/png/mac 
+-I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/tiff/mac 
+-I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/jpeg/mac" 
+-DBUILD_OSG_APPLICATIONS=OFF 
+-DDYNAMIC_OPENTHREADS=OFF 
+-DDYNAMIC_OPENSCENEGRAPH=OFF 
+-DOSG_GL_DISPLAYLISTS_AVAILABLE=OFF 
+-DOSG_GL_MATRICES_AVAILABLE=ON 
+-DOSG_GL_VERTEX_FUNCS_AVAILABLE=ON 
+-DOSG_GL_VERTEX_ARRAY_FUNCS_AVAILABLE=ON 
+-DOSG_GL_FIXED_FUNCTION_AVAILABLE=ON 
+-DOSG_CPP_EXCEPTIONS_AVAILABLE=ON 
+-DOSG_GL1_AVAILABLE=ON 
+-DOSG_GL2_AVAILABLE=ON 
+-DOSG_GL3_AVAILABLE=OFF 
+-DOSG_GLES1_AVAILABLE=OFF 
+-DOSG_GLES2_AVAILABLE=OFF 
+-DOSG_GL_LIBRARY_STATIC=OFF 
+-DOSG_MSVC_VERSIONED_DLL=OFF 
+-DOSG_USE_QT=OFF 
+-DCURL_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/curl/include 
+-DCURL_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/curl/mac/lib/Release/libcurl.a 
+-DFREETYPE_INCLUDE_DIR_freetype2=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/freetype/include 
+-DFREETYPE_INCLUDE_DIR_ft2build=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/freetype/include 
+-DFREETYPE_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/freetype/mac/Release/libfreetype.a 
+-DJPEG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/jpeg 
+-DJPEG_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/jpeg/mac/Release/libjpeg-static.a 
+-DTIFF_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/tiff/libtiff 
+-DTIFF_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/tiff/mac/Release/libtiff-static.a 
+-DZLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/zlib 
+-DZLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/zlib/mac/Release/libz.a 
+-DPNG_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/png/mac/Release/libpng17.a 
+-DPNG_LIBRARY_DEBUG=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/png/mac/Debug/libpng17d.a 
+-DPNG_PNG_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/png 
+-DGIFLIB_INCLUDE_DIR=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/gif/lib 
+-DGIFLIB_LIBRARY=/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/gif/mac/Release/lib/.libs/libgif.a 
+-DBoost_INCLUDE_DIR="" 
+/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/OpenSceneGraph
+
+xcodebuild -configuration Debug build
+
 xcodebuild -configuration Release build
 
 *ROCKET
