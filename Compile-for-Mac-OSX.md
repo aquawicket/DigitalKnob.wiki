@@ -8,10 +8,10 @@ MAC OSX install
 
 OSX 10.10.1 (Yosemity) 
 
-*MACPORTS
+**MACPORTS**
 * install MacPorts https://www.macports.org/install.php
 
-*SUBVERSION
+**SUBVERSION**
 * sudo port install subversion
 * cd Desktop
 * svn checkout https://github.com/aquawicket/DigitalKnob/trunk/ digitalknob
