@@ -16,17 +16,17 @@ OSX 10.10.1 (Yosemity)
 * cd Desktop
 * svn checkout https://github.com/aquawicket/DigitalKnob/trunk/ digitalknob
 
-*XCODE
+**XCODE**
 * https://developer.apple.com/downloads/
 * install XCode 6.1
 * run XCode to finish setting up environment 
 
-*CMAKE
+**CMAKE**
 * install CMake http://DigitalKnob.com/Download/Tools/cmake-3.4.0-rc1-Darwin-x86_64.dmg
 * sudo port install cmake
 
 
-**Single commands to build all libraries 
+**Single commands to build all libraries**
 
 (In Terminal)
 cd into /digitalknob/DKPlugins (each library command assumes you are here)
@@ -35,13 +35,13 @@ In order, copy and paste each command.
 NOTE: all occurences of /"username"/ must be replaced with your correct directory name. 
       It's best to just copy this document and do a "replace all" ;)
 
-*GIF
+**GIF**
 cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/giflib-5.1.1.tar.gz; gunzip -c giflib-5.1.1.tar.gz | tar xopf -; mv giflib-5.1.1 gif; cp -RfXv "_patches_/gif" "."; cd gif; mkdir mac; cd mac; mkdir Debug; cd Debug; ../../configure --disable-shared --enable-static; make; cd ../; mkdir Release; cd Release; ../../configure --disable-shared --enable-static; make; cd ../../../../
 
-*ZLIB
+**ZLIB**
 cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/zlib128.zip; unzip -a -o zlib128.zip; mv zlib-1.2.8 zlib; cp -RfXv "_patches_/zlib" "."; cd zlib; mkdir mac; cd mac; cmake -G "Xcode" ../../zlib -DCMAKE_OSX_ARCHITECTURES="i386;x86_64"; xcodebuild -target zlibstatic -configuration Debug build; xcodebuild -target zlibstatic -configuration Release build; cd ../../../
 
-*FREETYPE
+**FREETYPE**
 cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/freetype-2.5.5.tar.gz; gunzip -c freetype-2.5.5.tar.gz | tar xopf -; mv freetype-2.5.5 freetype; cp -RfXv "_patches_/freetype" "."; cd freetype; mkdir mac; cd mac; cmake -G "Xcode" ../../freetype -DCMAKE_OSX_ARCHITECTURES="i386;x86_64"; xcodebuild -target freetype -configuration Debug build; xcodebuild -target freetype -configuration Release build; cd ../../../
 
 *PNG
