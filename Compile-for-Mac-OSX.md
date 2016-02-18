@@ -37,7 +37,7 @@ NOTE: all occurences of /"username"/ must be replaced with your correct director
 
 **GIF**
 
-cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/giflib-5.1.1.tar.gz; gunzip -c giflib-5.1.1.tar.gz | tar xopf -; mv giflib-5.1.1 gif; cp -RfXv "_patches_/gif" "."; cd gif; mkdir mac; cd mac; mkdir Debug; cd Debug; ../../configure --disable-shared --enable-static; make; cd ../; mkdir Release; cd Release; ../../configure --disable-shared --enable-static; make; cd ../../../../
+cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/giflib-5.1.1.tar.gz; gunzip -c giflib-5.1.1.tar.gz | tar xopf -; mv giflib-5.1.1 gif; cp -RfXv "patches/gif" "."; cd gif; mkdir mac; cd mac; mkdir Debug; cd Debug; ../../configure --disable-shared --enable-static; make CXXFLAGS="-arch i386" CFLAGS="-arch i386" LDFLAGS="-arch i386"; cd ../; mkdir Release; cd Release; ../../configure --disable-shared --enable-static; make CXXFLAGS="-arch i386" CFLAGS="-arch i386" LDFLAGS="-arch i386"; cd ../../../../
 
 **ZLIB**
 
