@@ -89,11 +89,11 @@ cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/libRocket-master.zip; 
 
 **BZIP2**
 
-cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/bzip2-1.0.6.tar.gz; gunzip -c bzip2-1.0.6.tar.gz | tar xopf -; mv bzip2-1.0.6 bzip2; cp -RfXv "_patches_/bzip2" "."; cp -RfXv "bzip2" "bzip3"; mv bzip3 bzip2/mac; cd bzip2; cd mac; make; cd ../../../
+cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/bzip2-1.0.6.tar.gz; gunzip -c bzip2-1.0.6.tar.gz | tar xopf -; mv bzip2-1.0.6 bzip2; cp -RfXv "_patches_/bzip2" "."; cp -RfXv "bzip2" "bzip3"; mv bzip3 bzip2/mac; cd bzip2; cd mac; make CXXFLAGS="-arch i386" CFLAGS="-arch i386" LDFLAGS="-arch i386"; cd ../../../
 
 **XZ**
 
-cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/xz-5.2.0.tar.gz; gunzip -c xz-5.2.0.tar.gz | tar xopf -; mv xz-5.2.0 xz; cd xz; mkdir mac; cd mac; mkdir Debug; cd Debug; ../../configure --disable-shared --enable-static; make; cd ../; mkdir Release; cd Release; ../../configure --disable-shared --enable-static; make; cd ../../../../
+cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/xz-5.2.0.tar.gz; gunzip -c xz-5.2.0.tar.gz | tar xopf -; mv xz-5.2.0 xz; cd xz; mkdir mac; cd mac; mkdir Debug; cd Debug; ../../configure --disable-shared --enable-static; make CXXFLAGS="-arch i386" CFLAGS="-arch i386" LDFLAGS="-arch i386"; cd ../; mkdir Release; cd Release; ../../configure --disable-shared --enable-static; make CXXFLAGS="-arch i386" CFLAGS="-arch i386" LDFLAGS="-arch i386"; cd ../../../../
 
 **ARCHIVE**
 
