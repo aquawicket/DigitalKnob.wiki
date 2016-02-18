@@ -143,6 +143,7 @@ cmake -G "Xcode"
 -I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/png/mac 
 -I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/tiff/mac 
 -I/Users/"username"/Desktop/digitalknob/DKPlugins/3rdParty/jpeg/mac" 
+-DCMAKE_OSX_ARCHITECTURES="i386;x86_64"
 -DBUILD_OSG_APPLICATIONS=OFF 
 -DDYNAMIC_OPENTHREADS=OFF 
 -DDYNAMIC_OPENSCENEGRAPH=OFF 
