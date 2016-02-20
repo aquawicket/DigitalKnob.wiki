@@ -38,3 +38,6 @@ yourself. Now, we try to build all of the tests.
 **NOTE**
 Sometimes windows fails to create short path names for directories. DK requires short path names.
 http://superuser.com/questions/681330/how-to-force-short-name-8dot3-generation
+You may need "unlocker" if the folders are locked.
+http://filehippo.com/download_unlocker/
+
