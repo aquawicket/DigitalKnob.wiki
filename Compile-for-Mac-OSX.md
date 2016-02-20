@@ -178,7 +178,7 @@ cd 3rdParty; curl -O http://digitalknob.com/Download/Libs/osgbullet-master.zip; 
 
 **DIGITALKNOB**
 
-mkdir mac; cd mac; cmake -G "Xcode" ../../DKPlugins -DCMAKE_OSX_ARCHITECTURES="x86_64" -DMAC=ON; xcodebuild -configuration Debug build; xcodebuild -configuration Release build; cd ../../../
+mkdir mac; cd mac; cmake -G "Xcode" ../../DKPlugins -DCMAKE_OSX_ARCHITECTURES="x86_64" -DMAC=ON; xcodebuild -configuration Debug build; xcodebuild -configuration Release build; cd ../
 
 
 **DKTest1**
