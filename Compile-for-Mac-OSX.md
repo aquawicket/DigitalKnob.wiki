@@ -6,7 +6,7 @@ Here are the step by step instruction and commands to get each tool for the tool
 MAC OSX install
 ---------------
 
-OSX 10.10.1 (Yosemity) 
+OSX 10.7.5 (LION) x64
 
 **MACPORTS**
 * install MacPorts https://www.macports.org/install.php
