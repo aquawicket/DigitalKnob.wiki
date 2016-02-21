@@ -18,7 +18,7 @@ OSX 10.7.5 (LION) x64
 
 **XCODE**
 * https://developer.apple.com/downloads/
-* install XCode 6.1
+* install XCode
 * run XCode to finish setting up environment 
 
 **CMAKE**
