@@ -7,7 +7,7 @@ Compile DigitalKnob for Windows 32bit
 
 ###"DKBuilder.exe opened successfully :D"<br>
 * choose win32 -> DKCreator 
-Build...
+
 
 
 
