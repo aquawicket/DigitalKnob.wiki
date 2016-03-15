@@ -1,4 +1,4 @@
-Compile DigitalKnob for Windows 32bit
+Compile DKApps for Windows 32bit
 -------------------------------------
 
 1. Download DKBuilder.exe <br>
