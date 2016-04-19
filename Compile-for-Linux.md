@@ -8,4 +8,6 @@ Compile DKCreator for Linux
 
 ###"DKBuilder opened successfully :D"<br>
 ( run app in terminal mode )
-*follow keys to build  linux, DKCreator 
+* Update the repository
+* Choose linux64
+* Build DKBuilderGUI
