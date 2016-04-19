@@ -6,7 +6,9 @@ Compile DKApps for Windows 32bit
      "This is a portable exe and all package assets will be deployed into a /DKBuilder folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
 ###"DKBuilder.exe opened successfully :D"<br>
-* choose win32 -> DKCreator 
+* Update the repository
+* Choose win32
+* Build DKBuilderGUI
 
 
 
