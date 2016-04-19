@@ -6,7 +6,9 @@ Compile DKApps for Windows 64bit
      "This is a portable exe and all package assets will be deployed into a /DKBuilder folder in the same path as the executable. If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
 ###"DKBuilder.exe opened successfully :D"<br>
-* choose win64 -> DKCreator 
+* Update the repository
+* Choose win64
+* Build DKBuilderGUI
 
 
 
