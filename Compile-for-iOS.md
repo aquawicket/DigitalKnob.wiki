@@ -1,6 +1,3 @@
-Compile DKApps for iOS-simulator 32-bit
--------------------------------------
-
 1. Download DKBuilder-mac.zip <br>
      http://DigitalKnob.com/Download/DKBuilder-mac.zip <br>
      Unzip the app, right click, and "Show Package Contents" <br>
