@@ -1,6 +1,3 @@
-Compile DKCreator for Linux
--------------------------------------
-
 1. Download DKBuilder <br>
      http://DigitalKnob.com/Download/DKBuilder-linux.zip <br>
      Unzip it and run the app, choose Terminal Mode <br>
