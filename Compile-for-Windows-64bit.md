@@ -1,6 +1,3 @@
-Compile DKApps for Windows 64bit
--------------------------------------
-
 1. Download DKBuilder.exe <br>
      http://DigitalKnob.com/Download/DKBuilder.exe <br><br>
      "If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
