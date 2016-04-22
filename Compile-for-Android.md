@@ -1,6 +1,3 @@
-Compile DKApps for Android
--------------------------------------
-
 1. Download DKBuilder.exe <br>
      http://DigitalKnob.com/Download/DKBuilder.exe <br><br>
 
