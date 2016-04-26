@@ -16,9 +16,8 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Android
 ###How to compile DigitalKnob for iOS
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-iOS
 
-<br>
-<br>
+###Problems and Solutions
+https://github.com/aquawicket/DigitalKnob/wiki/Problems-and-Solutions
 
-// TODO: <br>
-// finish this documentation <br>
-// aquawicket@hotmail.com <br>
+<br>
+<br>
