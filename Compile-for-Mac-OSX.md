@@ -1,5 +1,5 @@
 1. Download DKBuilder-mac.zip <br>
-     http://DigitalKnob.com/Download/DKBuilder-mac64.zip <br>
+     http://DigitalKnob.com/Download/DKBuilder_mac64.zip <br>
      Unzip the app, right click, and "Show Package Contents" <br>
      Go into "Contents->MacOS" and run "DKBuilder" <br><br>
      
