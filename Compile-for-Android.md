@@ -32,7 +32,8 @@ Everything will import and you will get some errors..
             `jni.srcDirs = [] //disable automatic ndk-build call`
         `}`
     `}`
-
+* copy "C:\digitalknob\DKApps\DKSDLRocket\android32\Release\libs\armeabi-v7a\libSDL2.so" into the apps "jniLibs/armeabi-v7a folder"
+* build the app with your phone connected ;)
 
 
 
