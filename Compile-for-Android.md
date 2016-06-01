@@ -6,7 +6,7 @@
 ###"DKBuilder.exe opened successfully :D"<br>
 * Update the repository
 * Choose android32
-* Build DKBuilderGUI
+* Build DKSDLRocket
 
 
 
