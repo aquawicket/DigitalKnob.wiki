@@ -8,4 +8,4 @@
 ( run app in terminal mode )
 * Update the repository
 * Choose linux64
-* Build DKBuilderGUI
+* Build DKSDLCreator
