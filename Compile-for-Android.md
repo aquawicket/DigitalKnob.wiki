@@ -25,6 +25,13 @@ Everything will import and you will get some errors..
 * click the blue text "Select NDK"
 * Select valid NDK path
 * "C:\android-ndk-r10d"...  OK
+* In Android Studio..  goto GradleScripts>build.gradle(Module:app)
+* inside android {...}, add 
+`sourceSets {`
+        `main {`
+            `jni.srcDirs = [] //disable automatic ndk-build call`
+        `}`
+    `}`
 
 
 
