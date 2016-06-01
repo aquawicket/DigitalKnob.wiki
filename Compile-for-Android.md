@@ -8,7 +8,8 @@
 * Choose android32
 * Build DKSDLRocket
 
-
+If everything built successfully...
+Download and install [Android Studio 2.1.1](https://developer.android.com/studio/index.html)
 
 
 **NOTE**
