@@ -9,7 +9,9 @@
 * Build DKSDLRocket
 
 If everything built successfully...
-Download and install [Android Studio 2.1.1](https://developer.android.com/studio/index.html)
+* Download and install [Android Studio 2.1.1](https://developer.android.com/studio/index.html)
+* Open SDK Manager -> "Configure->SDK Manager"
+* Install Android 4.0.3
 
 
 **NOTE**
