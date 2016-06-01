@@ -18,6 +18,15 @@ If everything built successfully...
 ###Importing application
 * Open Android Studio and "Import project (Eclipse ADT,Gradle, etc.)"
 * Select "C:\digitalknob\DKApps\DKSDLRocket\android32\Release"
+Everything will import and you will get some errors..
+* "NDK integration is deprecated in the current plugin"...   
+* click the blue text to apply the fix..
+* "Android NDK location is not specified"
+* click the blue text "Select NDK"
+* Select valid NDK path
+* "C:\android-ndk-r10d"...  OK
+
+
 
 
 **NOTE**
