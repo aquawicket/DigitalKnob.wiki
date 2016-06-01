@@ -10,10 +10,14 @@
 
 If everything built successfully...
 
-#Installing Android Studio
+###Installing Android Studio
 * Download and install [Android Studio 2.1.1](https://developer.android.com/studio/index.html)
 * Open SDK Manager -> "Configure->SDK Manager"
 * Install Android 4.0.3
+
+###Importing application
+* Open Android Studio and "Import project (Eclipse ADT,Gradle, etc.)"
+* Select "C:\digitalknob\DKApps\DKSDLRocket\android32\Release"
 
 
 **NOTE**
