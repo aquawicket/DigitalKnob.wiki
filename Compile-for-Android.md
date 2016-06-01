@@ -29,7 +29,7 @@ Everything will import and you will get some errors..
 * inside android {...}, add 
 `sourceSets {`
         `main {`
-            `jni.srcDirs = [] //disable automatic ndk-build call`
+            `jni.srcDirs = []`
         `}`
     `}`
 * copy "C:\digitalknob\DKApps\DKSDLRocket\android32\Release\libs\armeabi-v7a\libSDL2.so" into the apps "jniLibs/armeabi-v7a folder"
