@@ -1,3 +1,5 @@
+[Compile DigitalKnob for Windows - VIDEO](https://www.youtube.com/watch?v=9YfZYTK66vo)
+
 1. Download DKBuilder.exe <br>
      http://DigitalKnob.com/Download/DKBuilder.exe <br><br>
      "If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
