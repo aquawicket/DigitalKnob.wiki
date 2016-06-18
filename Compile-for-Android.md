@@ -18,8 +18,13 @@ If everything built successfully...
 ###Importing application
 * Open Android Studio and "Import project (Eclipse ADT,Gradle, etc.)"
 ![](http://digitalknob.com/images/AndroidStudio211.png)
+
 * Select "C:\digitalknob\DKApps\DKSDLRocket\android32\Release"
-![](htp://DigitalKnob.com/images/AndroidStudio211-pick_app.png)
+![](http://DigitalKnob.com/images/AndroidStudio211-pick_app.png)
+
+Rename the folder...
+![](http://DigitalKnob.com/images/AndroidStudioRename.png)
+
 Everything will import and you will get some errors..
 * "NDK integration is deprecated in the current plugin"...   
 * click the blue text to apply the fix..
