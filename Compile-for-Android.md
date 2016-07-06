@@ -19,7 +19,7 @@ If everything built successfully...
 * Open Android Studio and "Import project (Eclipse ADT,Gradle, etc.)"
 ![](http://digitalknob.com/images/AndroidStudio211.png)
 
-* Select "C:\digitalknob\DKApps\DKSDLRocket\android32\Release"
+* Select "C:\digitalknob\DKApps\DKSDLOS\android32\Release"
 ![](http://DigitalKnob.com/images/AndroidStudio211-pick_app.png)
 
 Rename the folder...
