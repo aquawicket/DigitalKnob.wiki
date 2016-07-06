@@ -8,6 +8,4 @@
 ###"DKBuilder.exe opened successfully :D"<br>
 * Update the repository
 * Choose iossim32
-* Build DKCore
-
-*NOTE: DK is very young to iOS still. Many libraries still require work. 
+* Build DKSDLOS
