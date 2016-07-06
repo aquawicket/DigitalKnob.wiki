@@ -5,7 +5,7 @@
 ###"DKBuilder.exe opened successfully :D"<br>
 * Update the repository
 * Choose win64
-* Build DKSDLCreator
+* Build DKSDLOS
 
 
 
