@@ -12,5 +12,5 @@ Sometimes windows fails to create short path names for directories. DK requires 
 
 ###*Microsoft Visual Studio 2015 Update 3 fails to install
 If Visual Studio fails to install, you may need to install Microsoft .NET framework 4.6.2 first.
-https://www.microsoft.com/en-us/download/details.aspx?id=53344
+https://www.microsoft.com/en-us/download/details.aspx?id=53344 <br>
 NOTE: You need to uninstall the components first before attempting a reinstall.  
