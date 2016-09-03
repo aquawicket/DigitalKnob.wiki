@@ -7,7 +7,7 @@
 ###"DKBuilder.exe opened successfully :D"<br>
 * Update the repository
 * Choose win32
-* Build DKSDLOS
+* Build any app.
 
 
 
