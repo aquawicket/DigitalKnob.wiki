@@ -8,4 +8,4 @@
 ###"DKBuilder.exe opened successfully :D"<br>
 * Update the repository
 * Choose mac64
-* Build DKSDLOS
+* Build any app
