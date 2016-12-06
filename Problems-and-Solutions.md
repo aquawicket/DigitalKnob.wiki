@@ -14,3 +14,8 @@ Sometimes windows fails to create short path names for directories. DK requires 
 If Visual Studio fails to install, you may need to install Microsoft .NET framework 4.6.2 first.
 https://www.microsoft.com/en-us/download/details.aspx?id=53344 <br>
 NOTE: You need to uninstall the failed components first before attempting a reinstall.  
+
+###*Linux or Mac give me "No CMAKE_CXX_COMPILER could be found"
+Open terminal, and enter these commands.
+sudo apt-get update
+sudo apt-get install build-essential
