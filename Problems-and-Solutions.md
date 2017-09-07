@@ -10,8 +10,8 @@ http://superuser.com/questions/499078/refresh-icon-cache-without-rebooting
 ###*Windows short path file names
 Sometimes windows fails to create short path names for directories. DK requires short path names. http://superuser.com/questions/681330/how-to-force-short-name-8dot3-generation
 
-`fsutil 8dot3name query`
-`fsutil behavior set disable8dot3 0`
+`fsutil 8dot3name query`<br>
+`fsutil behavior set disable8dot3 0`<br>
 `fsutil file setshortname "Program Files" PROGRA~1`
 `fsutil file setshortname "Program Files (x86)" PROGRA~2`
 `dir /X`
