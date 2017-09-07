@@ -12,9 +12,9 @@ Sometimes windows fails to create short path names for directories. DK requires 
 
 `fsutil 8dot3name query`<br>
 `fsutil behavior set disable8dot3 0`<br>
-`fsutil file setshortname "Program Files" PROGRA~1`
-`fsutil file setshortname "Program Files (x86)" PROGRA~2`
-`dir /X`
+`fsutil file setshortname "Program Files" PROGRA~1`<br>
+`fsutil file setshortname "Program Files (x86)" PROGRA~2`<br>
+`dir /X`<br>
 
 You may need "lockhunter" if the Progrm Files folders are locked. https://lockhunter.com/
 
