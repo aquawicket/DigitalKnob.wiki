@@ -1,5 +1,3 @@
-NOTE: I don't like the idea of any documentation being outside of the code base. Everything should be contained for potential migration purposes. 
-
 ###How to compile DigitalKnob for Windows 32
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
