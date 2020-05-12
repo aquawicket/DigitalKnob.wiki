@@ -1,5 +1,5 @@
 1. Download DKBuilder.exe <br>
-     http://DigitalKnob.com/Download/DKBuilder.exe <br><br>
+     https://github.com/aquawicket/DKBinaries/raw/master/DKBuilder_64.exe <br><br>
      "If the program simply fails to open, please notify me so we can fix it" - aquawicket@hotmail.com
 
 ###"DKBuilder.exe opened successfully :D"<br>
