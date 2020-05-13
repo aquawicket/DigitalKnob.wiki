@@ -7,7 +7,7 @@ https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-64bit
 **###How to compile DigitalKnob for Mac OSX**
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Mac-OSX
 
-**###How to compile DigitalKnob for Linux** 
+**###How to compile DigitalKnob for Linux**<br>
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Linux
 
 **###How to compile DigitalKnob for Android**
