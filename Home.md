@@ -1,7 +1,7 @@
-**###How to compile DigitalKnob for Windows 32**
+**###How to compile DigitalKnob for Windows 32**<br>
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-32bit
 
-**###How to compile DigitalKnob for Windows 64**
+**###How to compile DigitalKnob for Windows 64**<br>
 https://github.com/aquawicket/DigitalKnob/wiki/Compile-for-Windows-64bit
 
 **###How to compile DigitalKnob for Mac OSX**
