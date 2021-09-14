@@ -1,24 +1,4 @@
-### Use CMake
-
-You'll need to clone the repository to your drive and download CMake 3.10 or above. <br>
-**Windows**<br>
-`git clone https://github.com/aquawicket/DigitalKnob.git /home/"$USER"/digitalknob/DK`<br>
-`cd /home/"$USER"/digitalknob/DK`<br>
-`git checkout -- .`<br>
-`git pull origin master`<br>
-
-**Linux and Osx**<br>
-`git clone https://github.com/aquawicket/DigitalKnob.git C:\Users\%USERNAME%\digitalknob\DK`<br>
-`cd C:\Users\%USERNAME%\digitalknob\DK`<br>
-`git checkout -- .`<br>
-`git pull origin master`<br>
-
-
-
-<br>
-<br>
-
-****NOTE****
+****NOTES****
 Sometimes windows fails to create short path names for directories. DK requires short path names. <br>
 [how-to-force-short-name-8dot3-generation](http://superuser.com/questions/681330/how-to-force-short-name-8dot3-generation) <br>
 You may need "unlocker" if the folders are locked. <br>
