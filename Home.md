@@ -1,4 +1,4 @@
-### Option1. ( Use the DKBuilder executable ) <br>
+### Option1. ( Use the DKBuilder executable ) DISCONTINUED <br>
 [DKBuilder_window32.exe](https://github.com/aquawicket/DKBinaries/raw/master/DKBuilder_windows32.exe) <br><br>
 [DKBuilder_window64.exe](https://github.com/aquawicket/DKBinaries/raw/master/DKBuilder_windows64.exe) <br><br>
 [DKBuilder_mac64](https://github.com/aquawicket/DKBinaries/raw/master/DKBuilder_mac64) <br><br>
